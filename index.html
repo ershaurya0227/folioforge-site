@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FolioForge — Every PDF tool. Zero uploads.</title>
+<meta name="description" content="27 private, client-side PDF tools by Shaurya Srivastava. Merge, split, compress, convert, OCR, sign and more — files never leave your device.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#FAF9F6;color:#141310;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:10;background:rgba(250,249,246,.88);backdrop-filter:blur(14px);border-bottom:1px solid #E7E2D8}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-weight:800;letter-spacing:-.03em;font-size:20px}.logo i{color:#E4572E;font-style:normal}
+.links{display:flex;gap:28px;font-size:14px;font-weight:600;color:#555149}.links a:hover{color:#141310}
+.btn{display:inline-flex;align-items:center;gap:8px;background:#141310;color:#FAF9F6;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid #141310;transition:.2s}
+.btn:hover{background:#E4572E;border-color:#E4572E;transform:translateY(-1px)}.btn.ghost{background:transparent;color:#141310}.btn.ghost:hover{color:#fff}
+.hero{padding:92px 28px 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#E4572E;margin-bottom:22px}
+h1{font-size:clamp(52px,7vw,88px);line-height:.96;letter-spacing:-.045em;margin:0 0 26px;font-weight:800}
+h1 em{font-family:"Instrument Serif",serif;font-weight:400;letter-spacing:-.02em}
+.lede{font-size:19px;line-height:1.65;color:#555149;max-width:560px;margin:0 0 34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}.note{margin-top:18px;font-size:13px;color:#8A8578;font-weight:600}
+.card{background:#fff;border:1px solid #E7E2D8;border-radius:24px;padding:28px;box-shadow:0 30px 70px rgba(20,19,16,.09)}
+.cardtop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #EEE9DE;padding-bottom:18px;margin-bottom:20px}
+.pill{background:#FFF1EA;color:#C7431F;padding:6px 11px;border-radius:999px;font-size:12px;font-weight:800}
+.drop{border:1.5px dashed #D8D0BF;border-radius:18px;padding:34px;text-align:center;background:#FCFBF8}
+.drop b{font-size:18px}.drop p{color:#777164;line-height:1.5}
+.rows{margin-top:18px;display:grid;gap:10px}.row{display:flex;justify-content:space-between;padding:13px 15px;background:#FAF9F6;border:1px solid #EEE9DE;border-radius:12px;font-size:14px;font-weight:600}
+.row span{color:#E4572E}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #E7E2D8;border-bottom:1px solid #E7E2D8}
+.stat{padding:30px 24px;border-right:1px solid #E7E2D8}.stat:last-child{border:0}.stat b{font-size:36px;letter-spacing:-.04em;display:block}.stat span{color:#777164;font-size:14px}
+section{padding:92px 0}h2{font-size:clamp(38px,5vw,58px);letter-spacing:-.04em;line-height:1.02;margin:0 0 18px}h2 em{font-family:"Instrument Serif",serif;font-weight:400}
+.sub{color:#555149;font-size:17px;line-height:1.65;max-width:640px;margin-bottom:42px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tool{background:#fff;border:1px solid #E7E2D8;border-radius:20px;padding:26px;transition:.2s}.tool:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(20,19,16,.08)}
+.num{color:#E4572E;font-weight:800;font-size:13px;letter-spacing:.12em}.tool h3{font-size:21px;margin:14px 0 10px;letter-spacing:-.02em}.tool p{color:#666157;line-height:1.6;margin:0}
+.dark{background:#141310;color:#FAF9F6}.dark .sub{color:#B8B2A4}.dark .tool{background:#1D1C18;border-color:#333128}.dark .tool p{color:#B8B2A4}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{border-top:2px solid #141310;padding-top:22px}.step b{font-size:42px;font-family:"Instrument Serif",serif;font-weight:400;color:#E4572E}.step h3{margin:12px 0 8px}.step p{color:#666157;line-height:1.6}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:18px}.qa{border:1px solid #E7E2D8;background:#fff;border-radius:18px;padding:24px}.qa h3{margin:0 0 10px}.qa p{color:#666157;line-height:1.6;margin:0}
+.final{text-align:center;padding:100px 28px}.final h2{font-size:clamp(44px,6vw,72px)}.final p{color:#666157;font-size:18px;margin:0 auto 32px;max-width:560px;line-height:1.6}
+footer{border-top:1px solid #E7E2D8;padding:34px 0;color:#777164;font-size:14px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding:56px 20px 50px}.wrap{padding:0 20px}.grid,.steps,.faq{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.links{display:none}.stat{border-bottom:1px solid #E7E2D8}}
+</style></head><body>
+<nav><div class="wrap nav"><a class="logo" href="#">Folio<i>Forge</i></a><div class="links"><a href="#tools">Tools</a><a href="#privacy">Privacy</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div><a class="btn" href="https://ershaurya0227.github.io/folio-forge/">Open FolioForge →</a></div></nav>
+<header class="wrap hero"><div><div class="eyebrow">27 tools · 100% private · Free</div><h1>Every PDF tool. <em>Zero uploads.</em></h1><p class="lede">Merge, split, compress, convert, OCR, sign and secure PDFs entirely in your browser. Your files never leave your device — no account, no waiting room, no watermark.</p><div class="cta"><a class="btn" href="https://ershaurya0227.github.io/folio-forge/">Start for free →</a><a class="btn ghost" href="#tools">Explore 27 tools</a></div><div class="note">Built by Shaurya Srivastava · Works on desktop & mobile · Dark mode included</div></div>
+<div class="card"><div class="cardtop"><b>Workspace</b><span class="pill">● Private by design</span></div><div class="drop"><b>Drop PDFs anywhere</b><p>Files are processed locally with pdf-lib, PDF.js and Tesseract OCR.</p><a class="btn" href="https://ershaurya0227.github.io/folio-forge/">Choose files</a></div><div class="rows"><div class="row">Merge & organise <span>8 tools</span></div><div class="row">Convert & compress <span>7 tools</span></div><div class="row">Edit & sign <span>9 tools</span></div><div class="row">Secure & inspect <span>3 tools</span></div></div></div></header>
+<div class="wrap"><div class="stats"><div class="stat"><b>27</b><span>working tools</span></div><div class="stat"><b>0</b><span>uploads to a server</span></div><div class="stat"><b>253</b><span>automated checks passed</span></div><div class="stat"><b>Free</b><span>no account required</span></div></div></div>
+<section id="tools"><div class="wrap"><div class="eyebrow">The toolkit</div><h2>One place for <em>every</em> PDF job.</h2><p class="sub">From a quick merge to OCR, Bates numbering and a hand-drawn signature — the complete studio, without sending a single page anywhere.</p>
+<div class="grid">
+<div class="tool"><div class="num">01 · ORGANISE</div><h3>Merge, split & reorder</h3><p>Merge in custom order, split by ranges like 1–3, 5, extract, delete, reverse, duplicate, rotate and insert blank pages.</p></div>
+<div class="tool"><div class="num">02 · CONVERT</div><h3>Compress & convert</h3><p>Compress with a quality slider, PDF to JPG or PNG, images to PDF, grayscale, PDF to text and full OCR.</p></div>
+<div class="tool"><div class="num">03 · EDIT</div><h3>Edit & sign</h3><p>Watermarks, page numbers, headers, Bates numbering, text, highlight boxes, crop, resize and draw-to-sign.</p></div>
+<div class="tool"><div class="num">04 · SECURE</div><h3>Inspect & optimise</h3><p>Edit metadata, inspect document details, optimise and repair — with honest before-and-after file sizes.</p></div>
+<div class="tool"><div class="num">05 · WORKFLOW</div><h3>Fast, keyboard-friendly</h3><p>Drag-and-drop anywhere, live page thumbnails, file reordering, tool search with the / key and instant downloads.</p></div>
+<div class="tool"><div class="num">06 · DESIGN</div><h3>Calm on every screen</h3><p>Editorial typography, strict alignment, dark mode that follows your system, and a layout built for phones too.</p></div>
+</div></div></section>
+<section class="dark" id="privacy"><div class="wrap"><div class="eyebrow">Privacy</div><h2>Your documents stay <em>yours.</em></h2><p class="sub">Most PDF sites ask you to upload contracts, IDs and invoices to a stranger's server. FolioForge runs the work on your own device instead.</p><div class="grid"><div class="tool"><h3>No uploads</h3><p>Processing happens in your browser tab. Closing the tab ends the session.</p></div><div class="tool"><h3>No account</h3><p>Open the tool, drop a file, download the result. Nothing to register.</p></div><div class="tool"><h3>Open source</h3><p>The code is public on GitHub, so anyone can verify how it works.</p></div></div></div></section>
+<section id="how"><div class="wrap"><div class="eyebrow">How it works</div><h2>Three steps. <em>That's it.</em></h2><p class="sub"></p><div class="steps"><div class="step"><b>1</b><h3>Drop your files</h3><p>Drag PDFs or images anywhere on the page, or pick them from your device.</p></div><div class="step"><b>2</b><h3>Pick a tool</h3><p>Choose from 27 tools, set ranges, quality or text, and preview pages live.</p></div><div class="step"><b>3</b><h3>Download</h3><p>Get the finished PDF, image or zip instantly — straight from your browser.</p></div></div></div></section>
+<section id="faq" style="padding-top:0"><div class="wrap"><div class="eyebrow">FAQ</div><h2>Questions, <em>answered.</em></h2><p class="sub"></p><div class="faq">
+<div class="qa"><h3>Is FolioForge really free?</h3><p>Yes. All 27 tools are free, with no account and no watermark on your output.</p></div>
+<div class="qa"><h3>Are my files uploaded?</h3><p>No. Everything runs client-side in your browser. OCR downloads its language model once, then reads pages locally.</p></div>
+<div class="qa"><h3>Does it work on mobile?</h3><p>Yes — the studio is responsive, with touch-friendly controls and dark mode.</p></div>
+<div class="qa"><h3>Who built it?</h3><p>Shaurya Srivastava, a B.Tech CSE student at the University of Lucknow, with React, TypeScript, pdf-lib, PDF.js and Tesseract.js.</p></div>
+</div></div></section>
+<div class="wrap final"><h2>Forge your next PDF.</h2><p>Private, fast and free — open the studio and finish the job in under a minute.</p><a class="btn" href="https://ershaurya0227.github.io/folio-forge/">Open FolioForge →</a></div>
+<footer><div class="wrap foot"><span><b style="color:#141310">FolioForge</b> · Every PDF tool. Zero uploads.</span><span><a href="https://github.com/ershaurya0227/folio-forge">GitHub</a> · <a href="https://ershaurya0227.github.io/shaurya-ai-portfolio/">Shaurya's portfolio</a></span><span>© 2026 Shaurya Srivastava</span></div></footer>
+</body></html>
